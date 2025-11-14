@@ -1,8 +1,8 @@
 // SuperCollider code to recreate the analyzed audio sample
-// Load this file and execute the sections to recreate the sound
+// This file can be executed from command line: sclang recreate_sample.sc
 
-// Boot the server
-s.boot;
+// Main execution block
+(
 
 // Define SynthDefs for different types of sounds
 (
